@@ -1,0 +1,6 @@
+[
+  { "name": "01-cover.jpg", "query": "?shot=cover" },
+  { "name": "02-press.jpg", "query": "?shot=press" },
+  { "name": "03-proof.jpg", "query": "?shot=proof" },
+  { "name": "04-fulltime.jpg", "query": "?shot=fulltime" }
+]

@@ -1,0 +1,12 @@
+# Build output and local tooling state; never part of the entry.
+/out/
+/tools/.chrome-*/
+/tools/crops/
+node_modules/
+
+# Bounty kit and its download, kept beside the entry but not committed.
+/best-soccer-game-20261207-1600-kit/
+/best-soccer-game-20261207-1600-kit-*.tar.gz
+/kit-fresh/
+/kit-fresh.tar.gz
+/transcripts.tar.gz

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASHFALL vs EMBERLINE — The Cage Cup Final</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #02040a; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #stage { position: relative; line-height: 0; }
+  canvas { display: block; background: #050810; cursor: crosshair; box-shadow: 0 0 90px rgba(46, 230, 255, 0.12); }
+  .hint { position: absolute; left: 50%; bottom: 8px; transform: translateX(-50%); font: 11px/1.4 "Segoe UI", Arial, sans-serif; color: rgba(200, 235, 250, 0.42); letter-spacing: 2px; white-space: nowrap; pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
